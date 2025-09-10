@@ -9,13 +9,16 @@
       rel="stylesheet"
     />
     <style>
-        *{
-            margin: 0px;
-            padding: 0px;
-        }
+      * {
+        margin: 0px;
+        padding: 0px;
+      }
       .carousel-item img {
         height: 70vh;
         object-fit: cover;
+      }
+      html {
+        scroll-behavior: smooth;
       }
     </style>
   </head>
@@ -32,16 +35,19 @@
         >
           <span class="navbar-toggler-icon"></span>
         </button>
+        <!-- Navbar links -->
         <div class="collapse navbar-collapse" id="navbarContent">
           <ul class="navbar-nav me-auto mb-2 mb-lg-0">
             <li class="nav-item">
-              <a class="nav-link px-3 text-dark" href="#">Section 1</a>
+              <a class="nav-link px-3 text-dark" href="#image-gallery"
+                >Image Gallery</a
+              >
             </li>
             <li class="nav-item">
-              <a class="nav-link px-3 text-dark" href="#">Section 2</a>
+              <a class="nav-link px-3 text-dark" href="#cards">Card Section</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link px-3 text-dark" href="#">Section 3</a>
+              <a class="nav-link px-3 text-dark" href="#contact">Contact</a>
             </li>
           </ul>
           <div class="d-flex">
@@ -155,53 +161,95 @@
 
     <!-- Second Image Section -->
 
-    <section class="container my-5">
-
-        <!-- first row -->
-        <div class="row mb-4 align-items-stretch">
-            <div class="col-4">
-                <img src="https://placehold.co/200x300" alt="Wide Image" style="object-fit:cover;" class="w-100 h-100" />
-            </div>
-            <div class="col-8">
-                <div class="row g-3 align-items-stretch mb-3">
-                    <div class="col-3">
-                        <img src="https://placehold.co/200x300" alt="Wide Image" style="object-fit:cover;" class="h-100 w-100" />
-                    </div>
-                    <div class="col-3">
-                        <img src="https://placehold.co/200x300" alt="Wide Image" style="object-fit:cover;" class="h-100 w-100" />
-                    </div>
-                    <div class="col-6">
-                        <img src="https://placehold.co/400x300"  style="object-fit:cover;" alt="Wide Image" class="h-100 w-100" />
-                    </div>
-                </div>
-                <div class="row g-3 align-items-stretch">
-                    <div class="col-3">
-                        <img src="https://placehold.co/200x300" alt="Wide Image" style="object-fit:cover;" class="h-100 w-100" />
-                    </div>
-                    <div class="col-3">
-                        <img src="https://placehold.co/200x300" alt="Wide Image" style="object-fit:cover;" class="h-100 w-100" />
-                    </div>
-                    <div class="col-6">
-                        <img src="https://placehold.co/400x300"  style="object-fit:cover;" alt="Wide Image" class="h-100 w-100" />
-                    </div>                    
-                </div>
-            </div>
+    <section id="image-gallery" class="container my-5">
+      <!-- first row -->
+      <div class="row mb-4 align-items-stretch">
+        <div class="col-4">
+          <img
+            src="https://placehold.co/200x300"
+            alt="Wide Image"
+            style="object-fit: cover"
+            class="w-100 h-100"
+          />
         </div>
-
-        <!-- second row -->
-        <div class="row">
-            <div class="col-4">
-                <img src="https://placehold.co/200x300" alt="Wide Image" class="img-fluid h-100 w-100" />
+        <div class="col-8">
+          <div class="row g-3 align-items-stretch mb-3">
+            <div class="col-3">
+              <img
+                src="https://placehold.co/200x300"
+                alt="Wide Image"
+                style="object-fit: cover"
+                class="h-100 w-100"
+              />
             </div>
-            <div class="col-8">
-                <img src="https://placehold.co/600x300" alt="Wide Image" style="object-fit:cover;" class="img-fluid h-100" />
+            <div class="col-3">
+              <img
+                src="https://placehold.co/200x300"
+                alt="Wide Image"
+                style="object-fit: cover"
+                class="h-100 w-100"
+              />
             </div>
+            <div class="col-6">
+              <img
+                src="https://placehold.co/400x300"
+                style="object-fit: cover"
+                alt="Wide Image"
+                class="h-100 w-100"
+              />
+            </div>
+          </div>
+          <div class="row g-3 align-items-stretch">
+            <div class="col-3">
+              <img
+                src="https://placehold.co/200x300"
+                alt="Wide Image"
+                style="object-fit: cover"
+                class="h-100 w-100"
+              />
+            </div>
+            <div class="col-3">
+              <img
+                src="https://placehold.co/200x300"
+                alt="Wide Image"
+                style="object-fit: cover"
+                class="h-100 w-100"
+              />
+            </div>
+            <div class="col-6">
+              <img
+                src="https://placehold.co/400x300"
+                style="object-fit: cover"
+                alt="Wide Image"
+                class="h-100 w-100"
+              />
+            </div>
+          </div>
         </div>
+      </div>
+
+      <!-- second row -->
+      <div class="row">
+        <div class="col-4">
+          <img
+            src="https://placehold.co/200x300"
+            alt="Wide Image"
+            class="img-fluid h-100 w-100"
+          />
+        </div>
+        <div class="col-8">
+          <img
+            src="https://placehold.co/600x300"
+            alt="Wide Image"
+            style="object-fit: cover"
+            class="img-fluid h-100"
+          />
+        </div>
+      </div>
     </section>
-    
 
     <!-- Card Section -->
-    <section class="container my-5">
+    <section id="cards" class="container my-5">
       <div class="row g-4">
         <div class="col-12 col-md-4">
           <div class="card border-0">
@@ -249,7 +297,7 @@
     </section>
 
     <!-- Footer -->
-    <footer class="bg-light py-5 mt-5">
+    <footer id="contact" class="bg-light py-5 mt-5">
       <div class="container">
         <div class="row">
           <div class="col-12 col-md-4 mb-4">
